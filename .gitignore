@@ -1,0 +1,29 @@
+# Estado local e extensões do Obsidian
+.obsidian/workspace*.json
+.obsidian/sync.json
+.obsidian/community-plugins.json
+.obsidian/plugins/
+.trash/
+
+# Segredos e dados privados
+.env
+.env.*
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+Privado/
+Anexos/
+*.db
+*.sqlite*
+*.pdf
+*.docx
+*.csv
+*.xlsx
+
+# Sistema
+.DS_Store
+Thumbs.db
