@@ -19,6 +19,15 @@ Cada assistente consulta as notas gravadas quando recebe a tarefa. As ferramenta
 
 Para sincronizar notas de trabalho, crie um repositório **privado** no GitHub e use-o como destino da sua cópia. Abra a pasta desse repositório como cofre. Se a cópia veio de um clone deste exemplo, confirme com `git remote -v` para onde o Git envia antes de qualquer push.
 
+Se o clone ainda aponta para o exemplo público, crie um repositório privado vazio e configure o novo destino. Substitua o endereço abaixo pelo do seu repositório:
+
+~~~sh
+git remote rename origin exemplo-publico
+git remote add origin https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git remote -v
+git push -u origin main
+~~~
+
 Na pasta da sua cópia:
 
 ~~~sh
